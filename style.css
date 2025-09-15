@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 10px;
+}
+
+.calculator{
+    border: 1px gray solid;
+    border-radius: 5px;
+    position: absolute;
+    display: grid;
+    grid-template-rows: 15%;
+    row-gap: 1rem;
+    padding: 1rem;
+    width: 400px;
+    height: 500px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.calculator-input{
+    background-color: gainsboro;
+    border: 1px gray solid;
+    padding: 0rem 0.5rem;
+    border-radius: 5px;
+    text-align: end;
+    font-size: 3rem;
+    width: 100%;
+    font-weight: bold;
+}
+.calculator-keys{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 1rem;
+}
+.calculator-keys button{
+    font-size: 2.5rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 1px gray solid;
+    border-radius: 5px;
+}
+
+.calculator-keys button:hover{
+    background-color: gainsboro;
+}
+
+#equal-sign{
+    grid-area: 2/4/6/5;
+    background-color: rgb(129, 152, 255);
+}
+
+#equal-sign:hover{
+    background-color: rgb(100, 128, 252) !important; 
+}
+
+.clear{
+    background-color: rgb(253, 153, 153);
+}
+
+.clear:hover{ 
+    background-color: rgb(250, 119, 119) !important;
+}
